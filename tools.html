@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools</title>
+  <style>
+
+    :root {
+    --bg-color: #012A4A;      
+    --snd-bg-color: #F7F2ED;  
+    --text-color: #E5E0D9;    
+    --main-color:#0b1d43;    
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--snd-bg-color);
+      margin: 0;
+      padding: 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--bg-color);
+      margin: 2rem 0;
+      font-size: 2rem;
+    }
+
+    .tools-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .tool-box {
+      background:var(--bg-color);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .tool-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .tool-box img {
+      width: 100px;
+      height: 50px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .tool-info {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .tool-name {
+      font-size: 1rem;
+      font-weight: bold;
+      color: var(--text-color);
+      margin-bottom: 4px;
+    }
+
+    .tool-desc {
+      font-size: 1rem;
+      color: var(--text-color);
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>My Tools</h2>
+  <div class="tools-container">
+    
+    <!-- Contoh Tools -->
+    <div class="tool-box">
+      <img src="vs code.jpg" alt="VS Code">
+      <div class="tool-info">
+        <div class="tool-name">Visual Studio Code</div>
+        <div class="tool-desc">Code editor utama yang digunakan untuk menulis, mengedit, dan mengembangkan project website maupun aplikasi.</div>
+      </div>
+    </div>
+
+    <div class="tool-box">
+      <img src="my sql.jpg" alt="MySQL">
+      <div class="tool-info">
+        <div class="tool-name">MySQL</div>
+        <div class="tool-desc">Digunakan sebagai sistem manajemen database untuk menyimpan dan mengolah data pada project berbasis sistem informasi.</div>
+      </div>
+    </div>
+
+    <div class="tool-box">
+      <img src="draw.io.jpg" alt="Draw.io">
+      <div class="tool-info">
+        <div class="tool-name">Draw.io</div>
+        <div class="tool-desc">Membantu dalam pembuatan diagram, flowchart, dan ERD yang digunakan untuk perancangan sistem maupun dokumentasi project.</div>
+      </div>
+    </div>
+
+    <div class="tool-box">
+      <img src="figma.jpg" alt="Figma">
+      <div class="tool-info">
+        <div class="tool-name">Figma</div>
+        <div class="tool-desc">Membuat desain antarmuka (UI) untuk aplikasi dan website secara kolaboratif.</div>
+      </div>
+    </div>
+
+    <div class="tool-box">
+      <img src="laragon.jpg" alt="Laragon">
+      <div class="tool-info">
+        <div class="tool-name">Laragon</div>
+        <div class="tool-desc">Software yang digunakan untuk menjalankan server lokal (Apache, MySQL, PHP) agar aplikasi web dapat diuji langsung di komputer.</div>
+      </div>
+    </div>
+
+    <div class="tool-box">
+      <img src="cisco.jpg" alt="Cisco Packet Tracer">
+      <div class="tool-info">
+        <div class="tool-name">Cisco Packet Tracer</div>
+        <div class="tool-desc">Digunakan untuk simulasi dan perancangan jaringan komputer, mendukung pembelajaran pada mata kuliah jaringan.</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

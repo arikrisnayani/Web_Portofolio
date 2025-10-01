@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+    --bg-color: #012A4A;      
+    --snd-bg-color: #F7F2ED;  
+    --text-color: #E5E0D9;    
+    --main-color:#0b1d43;  
+    }
+    .experience-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin: 30px auto;
+      max-width: 1000px;
+    }
+    .experience-box {
+      background: var(--bg-color);
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;               
+      align-items: center;          
+      gap: 20px;                    
+    }
+    .experience-box img {
+      width: 500px;     
+      height: auto;
+      border-radius: 8px;
+    }
+    .experience-text {
+      flex: 1; 
+      text-align: left;
+      font-size: 24px;
+    }
+
+    .experience h2 {
+        font-size: 40px;    
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .experience h3 {
+        font-size: 30px;    
+        margin: 20px 0;
+        color: var(--text-color);        
+    }
+
+    .sub-proker {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .sub-proker img {
+      width: 200px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+
+  </style>
+</head>
+<body>
+  <section class="experience" id="experience">
+    <h2>My Experience</span></h2>
+
+    <!-- Kepanitiaan -->
+    <h3>Kepanitiaan</h3>
+    <div class="experience-container">
+      <div class="experience-box">
+        <img src="INTEGER.jpeg" alt="Kepanitiaan 1">
+        <div class="experience-text">
+          <h4>INTEGER#6 - 2024</h4>
+          <p>Acara tahunan dalam rangka perayaan ulang tahun Jurusan Teknik Informatika. Aktif sebagai anggota sie pendaftaran dengan tanggung jawab dalam pengelolaan administrasi kegiatan.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Volunteer -->
+    <h3>Volunteer</h3>
+    <div class="experience-container">
+      <div class="experience-box">
+        <img src="EDUCARE.jpeg" alt="Volunteer">
+        <div class="experience-text">
+          <h4>IT Educare - 2024</h4>
+          <p>Mengajar dan memperkenalkan konsep Al kepada 31 anak-anak panti asuhan dengan pendekatan sederhana untuk menumbuhkan minat teknologi sejak dini.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Organisasi HMJ TI -->
+    <h3>Organisasi</h3>
+    <div class="experience-container">
+      <div class="experience-box">
+        <img src="HMJ.jpeg" alt="Organisasi HMJ TI">
+        <div class="experience-text">
+          <h4>HMJ TI 2025/2026</h4>
+          <p>Sebagai anggota bidang 4, Pengabdian Masyarakat yang berfokus pada kegiatan sosial dan program yang memberikan manfaat langsung bagi masyarakat.</p>
+
+          <!-- Sub Proker -->
+          <div class="sub-proker">
+            <img src="peduli alam.jpeg" alt="Proker 1">
+            <img src="techto.jpeg" alt="Proker 2">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+  </section>
+</body>
+</html>

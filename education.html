@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education</title>
+  <style>
+    :root {
+    --bg-color: #012A4A;      
+    --snd-bg-color: #F7F2ED;  
+    --text-color: #E5E0D9;    
+    --main-color:#0b1d43;  
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--snd-bg-color);
+    }
+
+    h2 {
+      text-align: center;
+      margin: 2rem 0;
+      color: var(--bg-color);
+      font-size: 2rem;
+    }
+
+    .education-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      padding: 0 2rem 4rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .education-box {
+      background: var(--bg-color);
+      border: 2px solid #eee;
+      border-radius: 16px;
+      padding: 1.8rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .education-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .education-box img.logo {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    .education-year {
+      font-weight: bold;
+      color: var(--primary-color);
+      margin-bottom: 0.5rem;
+      color: var(--text-color);
+    }
+
+    .education-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--text-color);
+    }
+
+    .education-subtitle {
+      font-size: 1rem;
+      color: #E5E0D9;
+      margin-bottom: 1rem;
+    }
+
+    .education-description {
+      font-size: 0.95rem;
+      color: var(--text-color);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .education-photos {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .education-photos img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .education-photos img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h2>Education</h2>
+  <div class="education-container">
+
+    <!-- SMA -->
+<div class="education-box">
+  <a href="https://smansabar.sch.id/" target="_blank">
+    <img src="logo sma.jpeg" alt="SMA Negeri 1 Banjar" class="logo">
+  </a>
+  <a href="https://smansabar.sch.id/" target="_blank" class="education-title">SMA Negeri 1 Banjar</a>
+  <div class="education-year">2021 - 2024</div>
+  <div class="education-subtitle">Science Major (MIPA)</div>
+  
+  <div class="education-photos">
+    <img src="KIMIA.jpeg" alt="Praktikum Kimia">
+    <img src="KIMIA 2.jpeg" alt="Praktikum Biologi">
+  </div>
+
+  <div class="education-description">
+    <p>Menempuh pendidikan SMA pada jurusan Matematika dan Ilmu Pengetahuan Alam (MIPA), dengan pembelajaran utama meliputi Matematika, Fisika, Kimia, dan Biologi.<p>
+  </div>
+</div>
+
+<div class="education-box">
+  <a href="https://undiksha.ac.id/en/" target="_blank">
+    <img src="logo undiksha.jpeg" alt="Universitas Pendidikan Ganesha" class="logo">
+  </a>
+  <a href="https://undiksha.ac.id/en/" target="_blank" class="education-title">Universitas Pendidikan Ganesha</a>
+  <div class="education-year">2024 - Sekarang</div>
+  <div class="education-subtitle">S1 Sistem Informasi</div>
+  
+  <div class="education-photos">
+    <img src="CODE.png" alt="Presentasi">
+    <img src="ODOO.png" alt="Kegiatan Kampus">
+  </div>
+
+
+  <div class="education-description">
+    Program Studi Sistem Informasi menekankan penguasaan teknologi informasi sekaligus pemahaman aspek manajerial. Mahasiswa dibekali keterampilan dalam analisis sistem, pengembangan perangkat lunak, pengelolaan basis data, dan manajemen proyek, sehingga mampu merancang solusi teknologi yang efektif dan selaras dengan kebutuhan organisasi maupun industri.
+  </div>
+</div>
+
+  </div>
+</body>
+</html>
